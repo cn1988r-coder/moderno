@@ -49,6 +49,8 @@ Agentes, façam exatamente esta tela inicial da imagem, sem inventar e sem mudar
 6. Nada embaixo da tela. Sem logos de Netflix, Prime, Disney ou HBO. Sem botões.
 7. Parem e mostrem esta tela antes de continuar.
 
+CORREÇÃO DO CARLOS (25 dez 2026, 06:51) — VALE MAIS QUE OS ITENS 4 E 5 ACIMA: o MODERNO é o aplicativo PESSOAL dele, então NÃO leva a marca CS+ (a marca é só do aplicativo dos aluguéis/clientes). Tirar o símbolo de play, o "CS+" e o "CENTRAL STREAMING". No centro da tela inicial vai escrito só MODERNO, em letras grandes, negrito, AZUL. Imagem corrigida: imagens/referencia-home-moderno.png. O resto do comando continua igual.
+
 ------------------------------------------------------------
 ORDEM FINAL
 Fazer Comando 1, mostrar e esperar aprovação. Depois Comando 2, mostrar e esperar aprovação. Depois Comando 3, mostrar e esperar aprovação. Não juntar tudo de uma vez.

@@ -9,7 +9,8 @@ Aplicativo pessoal do Carlos. Nome: **MODERNO** — só isso.
   - `referencia-whats-filmes.jpg` — Filmes listados por categoria (Comando 1)
   - `referencia-whats-series.jpg` — Série: temporadas e episódios listados, player embaixo (Comando 2)
   - `referencia-whats-player.jpg` — Player em tela cheia
-  - `referencia-whats-home.jpg` — Tela inicial CS+ Central Streaming (Comando 3)
+  - `referencia-whats-home.jpg` — Tela inicial original dela (Comando 3)
+  - `referencia-home-moderno.png` — Tela inicial CORRIGIDA pelo Carlos: sem a marca, escrito MODERNO em azul (vale para o Comando 3)
   - `referencia-whats-filmes-popup.jpg` — Filmes com pop-up de sinopse acima do player (Comando 4)
   - `referencia-whats-ajustes.jpg` — Tela de Ajustes (Comando 5)
 
