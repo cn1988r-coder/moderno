@@ -6,6 +6,7 @@ Aplicativo pessoal do Carlos. Nome: **MODERNO** — só isso.
 
 - `comandos-para-os-agentes.md` — os comandos oficiais das telas (um comando por imagem; fazer um por vez, mostrar e esperar aprovação).
 - `ordem-projeto-zerado.md` — a ordem dela pra nova equipe: projeto novo e vazio, não abrir nem copiar nada do antigo.
+- `ordem-rigida-dela.md` — a ORDEM RÍGIDA dela: excluir o antigo antes e confirmar por escrito; equipe nova; no máximo 3 agentes (interface, player, revisor); loop proibido; 15 minutos sem progresso = parar e avisar.
 - `imagens/` — as imagens de referência das telas:
   - `referencia-whats-filmes.jpg` — Filmes listados por categoria (Comando 1)
   - `referencia-whats-series.jpg` — Série: temporadas e episódios listados, player embaixo (Comando 2)
