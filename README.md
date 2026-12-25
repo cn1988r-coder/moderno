@@ -1,0 +1,22 @@
+# MODERNO
+
+Aplicativo pessoal do Carlos. Nome: **MODERNO** — só isso.
+
+## O que tem aqui
+
+- `comandos-para-os-agentes.md` — os comandos oficiais das telas (um comando por imagem; fazer um por vez, mostrar e esperar aprovação).
+- `imagens/` — as imagens de referência das telas:
+  - `referencia-whats-filmes.jpg` — Filmes listados por categoria (Comando 1)
+  - `referencia-whats-series.jpg` — Série: temporadas e episódios listados, player embaixo (Comando 2)
+  - `referencia-whats-player.jpg` — Player em tela cheia
+  - `referencia-whats-home.jpg` — Tela inicial CS+ Central Streaming (Comando 3)
+  - `referencia-whats-filmes-popup.jpg` — Filmes com pop-up de sinopse acima do player (Comando 4)
+  - `referencia-whats-ajustes.jpg` — Tela de Ajustes (Comando 5)
+  - `referencia-home-gpt.png` — Arte da tela inicial (preto com laranja/vermelho)
+
+## Regras do projeto
+
+- Visual: listas tipo Televizo, sem grade de capas. Moderno e bonito, do jeito que o Carlos aprovou em 25 dez 2026.
+- Método: cada tela nasce com imagem de referência + comando escrito. Um passo por vez, parando para aprovação. Sem inventar, sem juntar tudo de uma vez.
+- Construção: projeto NOVO, do zero — não é atualização em cima de projeto antigo (os agentes puxam referência do projeto antigo e erram).
+- Os comandos foram conferidos contra as imagens, item por item, em 25 dez 2026.
