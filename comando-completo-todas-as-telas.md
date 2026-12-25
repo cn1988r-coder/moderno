@@ -76,3 +76,11 @@ Login antes das outras. Depois: 1. Canais. 2. Filmes. 3. Séries. 4. Histórico.
 
 ## PROVA FINAL
 Vídeo na TV abrindo categorias dos três tipos só com setinhas (marcador sempre visível), contagens da lista de verdade pelo login, play de verdade num canal, num filme e num episódio, Filmes sem congelar/sair, nenhuma categoria sem abrir. Travou/não carregou/não abriu: parar em 15 minutos, mostrar onde e o erro, esperar a ordem dele. Não garantir nada — mostrar funcionando.
+
+## ATUALIZAÇÃO DELA — PLAYER PRETO E AZUL (25 dez 2026, 19:37; imagem: imagens/ref-player.jpg)
+- Player no estilo preto e azul das outras telas, nada gigante. Vídeo em tela cheia atrás, nada no centro da tela, sem marca, sem logo e sem coluna de ícones dentro do player.
+- Retângulo preto largo embaixo, perto da borda: x=160, y=900, 1600 de largura × 130 de altura, cantos arredondados de 24px, borda fina cinza escura. Fundo preto, sem azulado e sem degradê.
+- Barra fina de progresso AZUL em cima do retângulo, com o tempo atual em branco à esquerda e o tempo total em branco à direita, fonte de 24px.
+- Dentro do retângulo: play em círculo azul de 72px com triângulo branco no CANTO ESQUERDO (não no meio). Nome do filme/episódio/canal mais para o meio do painel, branco, fonte 36px; embaixo, gênero, ano e duração em fonte 24px. À direita, o relógio de verdade em branco, fonte 36px, com dia da semana e data embaixo em fonte 24px. O relógio anda de verdade, nunca parado no horário da imagem.
+- Azul só no play e na barra de progresso. Controles padrão do ExoPlayer escondidos.
+- (O trecho do ExoPlayer foi atualizado por ela no mesmo envio: play azul no canto esquerdo e nome/informação mais para o meio — vale esta redação.)
