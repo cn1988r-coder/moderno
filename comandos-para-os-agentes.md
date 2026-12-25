@@ -86,3 +86,24 @@ CONTEÚDO:
 
 CORREÇÃO DO COMANDO 5 - COMBINAR COM A BARRA DO INÍCIO
 A tela de Ajustes tem que combinar com a barra de ícones da tela inicial. Na extrema esquerda, manter igual a barra: início, TV, filmes, relógio, configurações, um embaixo do outro, ícones brancos de 40px, quadrado selecionado de 96x96px com cantos arredondados 20px. Nesta tela, só o ícone de configurações fica selecionado em azul. O ícone de início fica branco, sem fundo. Ao lado da barra vem o título Ajustes, depois as categorias e depois a lista de ajustes, nos tamanhos já fechados no Comando 5, reduzindo a largura das colunas para caber a barra sem aumentar nada.
+
+------------------------------------------------------------
+COMANDO 6 - TELA INICIAL DO MODERNO, ESCRITO MODERNO EM AZUL
+(comando escrito pela Muse daqui, a pedido do Carlos em 25 dez 2026, no modelo dos comandos acima; a imagem dele é a referencia-home-moderno.png)
+------------------------------------------------------------
+Agentes, façam exatamente esta tela inicial da imagem, igual, sem inventar e sem mudar o layout. Nada gigante, nada à moda louca. Tamanhos fechados abaixo, em tela 1920x1080. Não aumentar fonte, ícone nem botão além disso.
+TAMANHOS OBRIGATÓRIOS:
+1. Margem segura: 96px esquerda e direita, 56px topo, 48px embaixo.
+2. Barra da esquerda: ícones de 40px, um embaixo do outro, com 56px de espaço entre eles. Ícone selecionado: quadrado de 96x96px, cantos arredondados 20px, fundo azul.
+3. Palavra MODERNO no centro: fonte 120px, negrito, maiúsculas, azul vivo (o mesmo azul do quadrado selecionado), centralizada na horizontal e na vertical, contando a tela inteira.
+CONTEÚDO:
+4. Fundo preto azulado liso, chapado, sem brilho pesado e sem faísca.
+5. Lado esquerdo, menu só de ícones, um embaixo do outro, nesta ordem: início, TV, filmes, relógio, configurações.
+6. Ícone de início selecionado: quadrado arredondado azul, casa branca dentro. Os outros ícones brancos, sem fundo.
+7. Centro da tela: só a palavra MODERNO, em azul. Sem símbolo de play, sem marca nenhuma, sem texto embaixo. Este aplicativo é pessoal: NÃO entra a marca CS+ nem o texto CENTRAL STREAMING (a marca é só do aplicativo dos clientes).
+8. Nada embaixo da tela. Sem logos de Netflix, Prime, Disney ou HBO. Sem botões.
+9. Se ficar maior que a imagem, está errado. Reduzir até ficar igual e elegante. Parem e mostrem esta tela antes de continuar.
+
+------------------------------------------------------------
+ORDEM DE EXECUÇÃO DO CARLOS (25 dez 2026, 06:53)
+Começar pela TELA INICIAL (Comando 6), mostrar e esperar aprovação. Depois FILMES (Comando 1), mostrar e esperar aprovação. Depois SÉRIES (Comando 2), mostrar e esperar aprovação. Depois AJUSTES (Comando 5 com a correção dele). Uma tela por vez; juntar o projeto todo só no final, depois de cada tela aprovada. O Comando 4 (pop-up de sinopse) fica guardado no pacote, para entrar quando o Carlos mandar.
