@@ -12,7 +12,7 @@ Aplicativo pessoal do Carlos. Nome: **MODERNO** — só isso.
   - `referencia-whats-home.jpg` — Tela inicial CS+ Central Streaming (Comando 3)
   - `referencia-whats-filmes-popup.jpg` — Filmes com pop-up de sinopse acima do player (Comando 4)
   - `referencia-whats-ajustes.jpg` — Tela de Ajustes (Comando 5)
-  - `referencia-home-gpt.png` — Arte da tela inicial (preto com laranja/vermelho)
+  - `referencia-arte-home.png` — Arte da tela inicial — preto com laranja/vermelho
 
 ## Regras do projeto
 
